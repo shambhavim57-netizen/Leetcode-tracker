@@ -24,6 +24,7 @@ git push -u origin main
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0013-roman-to-integer) |
 ## String
@@ -52,5 +53,10 @@ git push -u origin main
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
