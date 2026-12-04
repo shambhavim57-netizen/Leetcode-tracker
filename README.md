@@ -54,9 +54,11 @@ git push -u origin main
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
