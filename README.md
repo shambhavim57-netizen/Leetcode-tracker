@@ -14,6 +14,7 @@ git push -u origin main
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0035-search-insert-position) |
 ## Hash Table
@@ -61,4 +62,12 @@ git push -u origin main
 | ------- |
 | [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0021-merge-two-sorted-lists) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
