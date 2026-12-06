@@ -14,6 +14,7 @@ git push -u origin main
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0035-search-insert-position) |
@@ -50,6 +51,7 @@ git push -u origin main
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0035-search-insert-position) |
 ## Linked List
 |  |
@@ -70,4 +72,8 @@ git push -u origin main
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0011-container-with-most-water) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
