@@ -22,6 +22,7 @@ git push -u origin main
 | [0053-maximum-subarray](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1480-running-sum-of-1d-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -109,4 +110,8 @@ git push -u origin main
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0003-longest-substring-without-repeating-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
