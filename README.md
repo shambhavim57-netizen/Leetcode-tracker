@@ -19,6 +19,7 @@ git push -u origin main
 | [0014-longest-common-prefix](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -37,6 +38,7 @@ git push -u origin main
 | [0002-add-two-numbers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0231-power-of-two) |
 | [2235-add-two-integers](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/2469-convert-the-temperature) |
@@ -127,4 +129,8 @@ git push -u origin main
 | ------- |
 | [0136-single-number](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0231-power-of-two) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
