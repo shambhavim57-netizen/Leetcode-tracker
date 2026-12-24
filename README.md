@@ -24,6 +24,7 @@ git push -u origin main
 | [0075-sort-colors](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0136-single-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0540-single-element-in-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -68,6 +69,7 @@ git push -u origin main
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0035-search-insert-position) |
+| [0540-single-element-in-a-sorted-array](https://github.com/shambhavim57-netizen/Leetcode-tracker/tree/master/0540-single-element-in-a-sorted-array) |
 ## Linked List
 |  |
 | ------- |
